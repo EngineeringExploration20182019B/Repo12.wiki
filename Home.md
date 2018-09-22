@@ -96,4 +96,64 @@ In order to proceed with our project i.e. the “Cargo Robo” fluently, we went
 
 A “**Conveyor system**” is a common piece of mechanical handling equipment that moves materials from one location to another. Conveyors are especially useful in applications involving the transportation of heavy or bulky materials. Conveyor systems allow quick and efficient transportation for a wide variety of materials, which make them very popular in the material handling and packaging industries. They also have popular consumer applications, as they are often found in supermarkets and airports, constituting the final leg of item/ bag delivery to customers. Many kinds of conveying systems are available and are used according to the various needs of different industries. There are chain conveyors (floor and overhead) as well. Chain conveyors consist of enclosed tracks, I-Beam, towline, power & free, and hand pushed trolleys.
 
+### 2.2    The Function of the conveyor belt are as follow: - 
+1.	Conveyer Belts should only be used in line with their intended purpose, i.e. for the transport of general cargo in bulk or materials in pieces the dimensions and weight of which is suited to the type and width of the belt. 
+2.	 The procedure of belt installation on a belt conveyor is specified in the Operation and Maintenance manual for the conveyor and the rules for operation and maintenance of belts are set out in operation manuals for conveyor belts. Any negligence to these rules in inadmissible due to safety reasons. 
+3.  The foregoing rule refers also to matching of the belt thickness and type to diameters of the conveyor drums, slope of the conveyor path and specification of side runners as well as the type of belt splicing. Only users shall be solely responsible for any damage to conveyor belt resulting from improper selection of the foregoing parameters. 
+4.  The operation temperature for belts is specified in applicable technical conditions of acceptance relevant to specific belt types. The belts of PVC, PWG, FIRECon®belts C, SAFECon®belts types shall be operated within the temperature range from +5 to +60°C and the HDCon®belts type – from -40 to +70°C. Other fabric and rubber belts manufactured by Conbelts shall be operated at temp from -25 to +60°C. This requirement is not applicable to frost-resistant belts. Belts should be used in line with the current state of the art. 
+5.  The use of handling methods which expose the belts to damage shall in each case be regarded as the user’s fault. Any damage to belts caused by improper use of them shall lead to making the warranty null and void. 
+6.  Belts for specific working conditions should be selected by the staff of the conveyor belt’s producer or a person/organization having necessary qualifications. Departure from so made selection upon the initiative of the user shall be his sole responsibility and serves as the reason to make the warranty null and void. 
+7.  Any amendments to the conveyor design without submission of relevant documents to the belt manufacturer shall make the warranty null and void. 1.4. Belts should be spliced in accordance with guidelines contained in the belt’s maintenance and operation documentation or e.g. in the information leaflets provided by manufacturers of materials used for splicing. In particular, belts must be spliced carefully and axially and solely by means of one technique. Any damage to conveyor belts caused by improper spicing shall not be covered by warranty obligations. 
+8.  Con-belts S.A. recommends vulcanized splicing by means of the hot vulcanization method with use of original materials supplied by the belt manufacturer and identical with materials used for production of belts. Mechanical joints can be made with use of materials available in the market and in accordance with guidelines issued by manufacturers of cleats or fasteners to be used for joints.
+9.  Users shall be solely responsible for proper selection of types and methods for belt splicing as well as for making reliable joints. Any claims by virtue of belt failures due to making improper mechanical joints shall be explicitly rejected. 
+10. If a belt is to be used for transporting people, it cannot be spliced mechanically, and the strength of the joint (glue or vulcanized) must be higher than 60% of the belt’s nominal strength. During the warranty period Conbelts S.A. shall be entitled to periodically inspect operation sites of conveyors belts at the premises of users. Users shall be obliged to submit documentation covering inspections and maintenance of both the belts and the conveyors themselves to be carried out by maintenance personnel of the plant.
+
+
+### 2.3   About Robotic Arm
+ A Robotic Arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex  robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or transitional (linear) displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand.
+
+![robotic hand](https://www.newsone.tv/wp-content/uploads/2017/01/Robot-Workers.jpg)[figure 2]
+
+### 2.4 The Existing Modern Robotic Arm
+Load unload robots also known as Loading and unloading robot and Robotized machine feeding, which are custom designed for unmanned production, and allow machines of various sizes and types to be fully automated in a single cell. The Load unload robots can load parts into a dedicated fixture and automatically unload the work piece onto the outboard pallet changer position.
+
+![robotic arm](https://thumbs.dreamstime.com/z/industry-concept-robot-picking-smart-warehouse-production-line-manufacturer-factory-industrial-product-place-103829265.jpg)  [figure 3]
+
+
+### 2.5 Loading and Unloading Robot Features
+•This industrial automation robotics can improve production efficiency. Robotized machine feeding will increase productivity and free skilled workers for more stimulating and fruitful work.
+•Load unload robots not only increase production speeds, it also protects workers from injury.
+•Each robotic machine loader can be fitted with proper end-of-arm-tooling that is compatible with your machine and product.They are extremely accurate and also have the dexterity to handle the part with care.  
+•Industrial robot arm can modify the program and the gripper clamp, rapid changes in the intelligent warehousing, debugging speed, eliminating the need for employees but also for the training time, can be quickly put into product. 
+
+### 2.6 Robotized machine feeding parameter
+|Types | Load Unload Robot|
+|-------------|-----------|
+|Axes| 4,6 |
+|Payload | 16kg|
+| H-Reach | 1801mm|
+| Robot-Mass |235Kg|
+| Mounting | floor,shelf |
+|Weight(Kg) | 180 |
+| Maximum load|8Kg|
+| Armsapn(mm)| 1365|
+|Re-positioning Accuracy| +0.1 and -0.1|
+| Protection class| IP65 |
+| Range and Motion | Axis-1 |±170º |
+|    | Axis-2| -85º～120º |
+|   | Axis-3 | -170º～85º|
+|    |Axis-4 | ±180º   |
+|     | Axis-5 |-135º～135º|
+|     | Axis-6 |±360º|
+|Speed and Motion|Axis-1|120º/S|
+|   | Axis-2| 120º/S|
+|    |Axis-3| 120º/S|
+|   |Axis-4 | 225º/S|
+|   |Axis-5| 145º/S|
+|   |Axis-6 | 300º/S|
+ 
+
+
+
+
 
