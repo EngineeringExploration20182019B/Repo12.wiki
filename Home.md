@@ -209,6 +209,11 @@ This link gives us information of the battery, its principle, its working, which
 ### 4.1.1	Working principle of Dc motor 
  A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
+![dc motor](https://www.groschopp.com/wp-content/uploads/2017/01/small-dc-motor-groschopp-500px.png) [figure 4.1]
+
+![principle of dc motor](http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/imgmag/dcmop.gif) [figure 4.2]
+
+
  
 
 
