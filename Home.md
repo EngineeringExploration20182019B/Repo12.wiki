@@ -81,5 +81,18 @@ b.	A noun representing the object on which the action verb take place.
 **Revised Problem definition 3**:  
 “Design an active and efficient Cargo Robo for the clients which can carry the goods for the distance of 40cm within 6second and efficiently too. Material used should be insulated in case of wiring and light weight. Weight of the Robo should not Exceed 1kg (according to our prototype and cost of the Robo should not exceed Rs 4000/-. The height, length and the breadth of the Robo should be 50cm,7cm and 40cm.It should perform in a perfect manner i.e. without stopping in between the task. It should start as soon as the goods is placed on it.
 
+# Gathering Pertinent Information
+         
+## 1.  The kind of information source which we searched for our course project
 
+               In order to proceed with our project i.e. the “Cargo Robo” fluently, we went through different sites and books such as YouTube, google, askme.com, David A. Bell and many more to gain knowledge about our project. We managed to know the working principle, the basic function of the different component and its sub-components, its design which will give the perfect outlook to our project.
+           We collected information about “Conveyor Belt” and “Robotic Hand” which is 100% related with our project and will lead us to correct way.
+
+ ## 2.	The Existing solutions to the problem are as follow: -
+(a)	Conveyor Belt
+(b)	Robotic Arm
+
+### 2.1	About Conveyor Belt
+
+[https://3.bp.blogspot.com/-DENuNqDAMnc/WZWa0kU1dNI/AAAAAAAAAHU/QGKiiZkl850sfO36Msy2KcBAi92sgHjWgCEwYBhgL/s400/Components-Belt-Conveyor-Process-Systems-Design.jpg](https://3.bp.blogspot.com/-DENuNqDAMnc/WZWa0kU1dNI/AAAAAAAAAHU/QGKiiZkl850sfO36Msy2KcBAi92sgHjWgCEwYBhgL/s400/Components-Belt-Conveyor-Process-Systems-Design.jpg)
 
