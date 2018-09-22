@@ -213,6 +213,17 @@ This link gives us information of the battery, its principle, its working, which
 
 ![principle of dc motor](http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/imgmag/dcmop.gif) [figure 4.2]
 
+### 4.2.2	Working principle of Battery
+  A battery consists of some number of voltaic cells. ... Redox reactions power the battery. Cations are reduced (electrons are added) at the cathode during charging, while anions are oxidized (electrons are removed) at the anode during charging. During discharge, the process is reversed.
+
+![principle of motors](https://image.slidesharecdn.com/dcmotor-150421122053-conversion-gate01/95/dc-motor-1-638.jpg?cb=1429618896) [figure 5]
+
+### 4.2.3  Working principle of bearing
+On the principle that rolling friction is less than sliding friction. Think of ball bearings as          
+little wheels inside of the machine. Would you rather pull a cart with wheels across the ground, or try to drag it wheels without? That’s without the principle
+
+
+
 
  
 
