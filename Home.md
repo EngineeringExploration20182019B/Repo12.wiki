@@ -151,6 +151,64 @@ Load unload robots also known as Loading and unloading robot and Robotized machi
 |   |Axis-4 | 225º/S|
 |   |Axis-5| 145º/S|
 |   |Axis-6 | 300º/S|
+
+
+### 2.7   Loading and unloading robot Application
+
+•Robotic Loading and unloading are made for machine tools. The production line loading and unloading a work piece flip, turn the work order and the like. 
+•Increased productivity. Robots increase machine production by up to 20% over traditional methods.
+•Eliminate Fixtures. Vision can be used to find parts on belt conveyor or on pallet.
+•The robots used in this application are able to handle large loads from 350 kg to 1,200 kg
+
+   
+## 3.The list of the sites and link which we went through to find some solutions.
+  After visiting to many sites we finally manage to collect more than sufficient knowledge related with our course project i.e. “Cargo Robo”. And here are all the sites listed below to which we visited and collected the information.
+
+*.https://www.youtube.com/watch?v=_7TiJuft_9Q
+  This is the video of a conveyor belt which demonstrates the working of it in large industries and mining sectors
+
+*.https://www.youtube.com/watch?v=eKkJN7WkCfw
+  This video shows the parts of the conveyor belt and the construction of it.
+
+*. https://www.youtube.com/watch?v=uWObbVRjtvA
+   This video shows the movable conveyor belt which can be used in industries where heavy materials are transporter
+
+ *.https://www.youtube.com/watch?v=7_orCzU1G9M
+   This video demonstrates how to make the conveyor belt 
+
+*.https://www.engineersgarage.com/search/google/dc%20motors
+  This is the link which provides the information of the dc motor, working of the dc motor
+ 
+*.http://forum.arduino.cc/index.php?topic=561666.0 
+  This link provides us the information of the dc motor, how it works, what would be the speed of the motor
+
+*.https://www.quora.com/How-does-a-conveyor-belt-work
+ This link gives us the information of how the conveyor belt rotates how it works and some information of the conveyor belt 
+
+
+*.https://science.howstuffworks.com/robot2.htm
+ By this link we generally get information of how the robotic arm work, what is the Robo, what all function would it carry, how it would work.
+
+*.https://en.wikipedia.org/wiki/Manipulator_(device)
+  This link provides us the information of the robotic manipulator. Its definition and such things.
+
+*.https://www.google.co.in/search?q=working+principle+of+battery&oq=working+principle+of+battery&aqs=chrome..69i57.9081j0j8&sourceid=chrome&ie=UTF-8
+This link gives us information of the battery, its principle, its working, which battery would use for our prototype.
+
+*.https://www.google.co.in/search?q=working+principle+or+bearing&oq=working+principle+or+bearing&aqs=chrome..69i57.8886j0j8&sourceid=chrome&ie=UTF-8
+ This link gave us the information about what is a bearing, what is its use, how does it help our prototype.
+
+*. http://mspde.usc.edu/inspiring/resource/sensor/Microsensors.pdf
+  This link gives us information about the sensors, how it could be used, what are microcontrollers what is there function 
+
+## 4. The components to be used in making our project
+	
+## 4.1 Components:
+ Battery or ac supply, DC motors, wires, Gears, cardboard, glues, pipes, bearing, tapes and tubes. 
+
+### 4.1.1	Working principle of Dc motor 
+ A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
+
  
 
 
