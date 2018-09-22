@@ -222,6 +222,14 @@ This link gives us information of the battery, its principle, its working, which
 On the principle that rolling friction is less than sliding friction. Think of ball bearings as          
 little wheels inside of the machine. Would you rather pull a cart with wheels across the ground, or try to drag it wheels without? That’s without the principle
 
+![gear](http://www.hszyjmjx.com/upload/image/20160329/20160329212144134413.jpg) [Gear]
+
+### 4.2.4	Working principle and kinetics of Gears 
+ It works on the principle of Conservation of angular momentum and mechanical advantage.
+When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as the driven gear. If two gears have the same number of teeth, then one turns of driver gear causes the driven gear to turn once. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied on the output shaft drives the load. One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. The module must be common to both the gears. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity. At the pitch point develops a tangential component of action-reaction due to contact between the gears. When the driver gear is smaller than the driven gear then speed is reduced and it amplifies torque in proportion to their teeth numbers.
+ The only way that the input and output shafts of a gear pair can be made to rotate in the same sense is by interposition of an odd number of intermediate gears. These do not affect the speed ratio between input and output shafts. Such a gear train is called a simple train. If there is no power flow through the shaft of an intermediate gear, then it is an idler gear. 
+
+
 
 
 
