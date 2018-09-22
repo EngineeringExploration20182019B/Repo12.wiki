@@ -84,9 +84,7 @@ b.	A noun representing the object on which the action verb take place.
 # Gathering Pertinent Information
          
 ## 1.  The kind of information source which we searched for our course project
-
-               In order to proceed with our project i.e. the “Cargo Robo” fluently, we went through different sites and books such as YouTube, google, askme.com, David A. Bell and many more to gain knowledge about our project. We managed to know the working principle, the basic function of the different component and its sub-components, its design which will give the perfect outlook to our project.
-           We collected information about “Conveyor Belt” and “Robotic Hand” which is 100% related with our project and will lead us to correct way.
+In order to proceed with our project i.e. the “Cargo Robo” fluently, we went through different sites and books such as YouTube, google, askme.com, David A. Bell and many more to gain knowledge about our project. We managed to know the working principle, the basic function of the different component and its sub-components, its design which will give the perfect outlook to our project. We collected information about “Conveyor Belt” and “Robotic Hand” which is 100% related with our project and will lead us to correct way.
 
  ## 2.	The Existing solutions to the problem are as follow: -
 (a)	Conveyor Belt
@@ -94,5 +92,8 @@ b.	A noun representing the object on which the action verb take place.
 
 ### 2.1	About Conveyor Belt
 
-[https://3.bp.blogspot.com/-DENuNqDAMnc/WZWa0kU1dNI/AAAAAAAAAHU/QGKiiZkl850sfO36Msy2KcBAi92sgHjWgCEwYBhgL/s400/Components-Belt-Conveyor-Process-Systems-Design.jpg](https://3.bp.blogspot.com/-DENuNqDAMnc/WZWa0kU1dNI/AAAAAAAAAHU/QGKiiZkl850sfO36Msy2KcBAi92sgHjWgCEwYBhgL/s400/Components-Belt-Conveyor-Process-Systems-Design.jpg)
+![conveyer belt](https://3.bp.blogspot.com/-DENuNqDAMnc/WZWa0kU1dNI/AAAAAAAAAHU/QGKiiZkl850sfO36Msy2KcBAi92sgHjWgCEwYBhgL/s400/Components-Belt-Conveyor-Process-Systems-Design.jpg)[figure 1]
+
+A “**Conveyor system**” is a common piece of mechanical handling equipment that moves materials from one location to another. Conveyors are especially useful in applications involving the transportation of heavy or bulky materials. Conveyor systems allow quick and efficient transportation for a wide variety of materials, which make them very popular in the material handling and packaging industries. They also have popular consumer applications, as they are often found in supermarkets and airports, constituting the final leg of item/ bag delivery to customers. Many kinds of conveying systems are available and are used according to the various needs of different industries. There are chain conveyors (floor and overhead) as well. Chain conveyors consist of enclosed tracks, I-Beam, towline, power & free, and hand pushed trolleys.
+
 
