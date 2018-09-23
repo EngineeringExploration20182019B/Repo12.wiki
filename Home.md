@@ -365,7 +365,9 @@ Here are some of the YouTube links
 
 Here are some of the images of the Cargo Robo 
 
+![picture](http://media.gettyimages.com/photos/robotic-arms-with-empty-conveyor-belt-picture-id637430968?s=170667a&w=1007)
 
+![picture](https://www.researchgate.net/profile/Diego_Perez_Losada/publication/257815192/figure/fig1/AS:297470132277261@1447933814719/Pick-up-cell-An-industrial-arm-gets-boxes-from-a-conveyor-belt-and-drops-it-on-top-of-a.png)
 
 
  
