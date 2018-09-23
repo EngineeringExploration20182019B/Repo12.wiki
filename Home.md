@@ -371,6 +371,8 @@ Here are some of the images of the Cargo Robo
 
 # CONCEPTUAL DESIGN
 
+## NEED STATEMENT
+
 Design a CARGO ROBO for the clients which can carry the goods for the distance of 40cm horizontally and can be flexed too for the vertical direction and cover it's distance for the time within 6 second and can carry the maximum weight of 1Kg and the cost of Rs 8000 . The breadth of ROBO is 7 cm and length of 50cm.
 
 ![chill](https://user-images.githubusercontent.com/42490285/45930583-dd6e9e00-bf16-11e8-812f-e2c4bc8977e9.PNG)
