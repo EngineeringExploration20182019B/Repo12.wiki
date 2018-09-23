@@ -390,11 +390,7 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 |3. Good/Products|3.Goods/ Product|
 |4. Sensor| 4.Presence /Withdraweled Goods|
 
- 
-
-
-
-
+![ghj](https://user-images.githubusercontent.com/42490285/45931615-44934f00-bf25-11e8-918c-406dd046288d.PNG)
 
 
 
