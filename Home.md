@@ -380,6 +380,16 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 ## FUNCTIONAL STRUCTURE
 
 ![BHJJVJHV](https://user-images.githubusercontent.com/42490285/45931267-8ec60180-bf20-11e8-8a94-8f026324175c.PNG)
+
+### The INPUT and OUTPUT of the system and represent black box model
+
+|**INPUTS**| **OUTPUTS**|
+|-------|------|
+|1. Electricity | 1.  Work Done|
+|2. Path | 2. Destination |
+|3. Good/Products|3.Goods/ Product|
+|4. Sensor| 4.Presence /Withdraweled Goods|
+
  
 
 
