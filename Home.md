@@ -242,6 +242,24 @@ Plug the two leads from the motor onto opposite terminals of a 9-volt battery. Y
 	
 # 5.All information collected through all means are recent and will help us a lot in making our project
 
+Table for information collected by various sources
+
+|Sl No.|Components and parts used |    | Mechanism/working Principle Identified| Links|
+|------|----------|-------|-----|-----|
+| | Electrical|Mechanical|  |  |
+|1 | DC Motor | Gear|Torque   &  Conservation or    angular  momentum|http://www.china-reducers.com/working-principle.html|
+|2 | Battery | Bearing | To provide an input & To make the friction less movement| https://www.quora.com/What-principle-make-the-ball-bearings-work|
+|3 | Wires |  |    To make the circuit complete| https://www.thespruce.com/what-is-a-conductor-1152883|
+| 4| Switches|   | To make ON and OFF connection|https://www.cisco.com/c/en/us/solutions/small-business/resource-center/connect-employees-offices/network-switch-how.html|
+
+# 6.The Direct solution available for our project
+## 6.1 As We want to make conveyor belt than itself it is as a solution for us
+So, we have found our design and will stick to it in order to complete our project successfully
+
+![circuit diagram of conveyer belt](http://www.engineeringexpert.net/Engineering-Expert-Witness-Blog/http://www.engineeringexpert.net/web/Engineering-Expert-Witness-Blog/wp-content/uploads//2012/02/Relay14.jpg)[figure 6]
+
+ 
+
 
 
 
