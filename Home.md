@@ -227,7 +227,25 @@ little wheels inside of the machine. Would you rather pull a cart with wheels ac
 ### 4.2.4	Working principle and kinetics of Gears 
  It works on the principle of Conservation of angular momentum and mechanical advantage.
 When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as the driven gear. If two gears have the same number of teeth, then one turns of driver gear causes the driven gear to turn once. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied on the output shaft drives the load. One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. The module must be common to both the gears. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity. At the pitch point develops a tangential component of action-reaction due to contact between the gears. When the driver gear is smaller than the driven gear then speed is reduced and it amplifies torque in proportion to their teeth numbers.
- The only way that the input and output shafts of a gear pair can be made to rotate in the same sense is by interposition of an odd number of intermediate gears. These do not affect the speed ratio between input and output shafts. Such a gear train is called a simple train. If there is no power flow through the shaft of an intermediate gear, then it is an idler gear. 
+ The only way that the input and output shafts of a gear pair can be made to rotate in the same sense is by interposition of an odd number of intermediate gears. These do not affect the speed ratio between input and output shafts. Such a gear train is called a simple train. If there is no power flow through the shaft of an intermediate gear, then it is an idler gear.
+
+![gears](https://www.polytechnichub.com/wp-content/uploads/2014/12/gears-image1.jpg) [figure 5.1]
+
+![gears](https://www.wikihow.com/images/thumb/0/09/Determine-Gear-Ratio-Step-1-Version-9.jpg/aid1400346-v4-728px-Determine-Gear-Ratio-Step-1-Version-9.jpg.webp) [figure 5.2]
+
+### 4.2.5	Constructing Conveyor Belt
+ Attach a 9-volt motor just in front of the wheel to the underside of the board so that the axle of the motor is parallel to the axle of the wheel. The motor axle should be about 2 inches away from the edge of the wheel. Duct tape the motor in place.
+Make the driver belt for the conveyor belt. Loop a rubber band around the wheel and all the way to the axle of the motor, so that it fits tightly enough that when one turns, the other one does, too. You can always cut and tie rubber bands together to make the belt fit. Do not tighten the rubber band so much that the truck (the part that the wheel’s balance on) tilts towards the motor.
+Cut a strip of duct tape. Make a single loop that goes around two wheels on the same side of the skateboard with the sticky side out. Do not get it tight enough to tilt the trucks, but make it tight enough so that moving the tape makes the wheels turn.
+Cut sections of popsicle stick that are as wide as the duct tape. Lay the sticks on the duct tape on the flat parts, side by side. This will form a type of boardwalk-style conveyor belt. Turn the conveyor belt by hand as you place the popsicle sticks on all the way around. Make sure that the sticks lie crosswise to the tape. If desired, a second layer of tape may be placed on top of the first all the way around while the conveyor belt is expanded as it goes around the outer circumference of one of the wheels.
+Plug the two leads from the motor onto opposite terminals of a 9-volt battery. You may find that the conveyor belt turns too fast or too slow. To speed up the conveyor belt, put layers of duct tape on the motor axle where the rubber band goes to make it thicker. To slow down the conveyor belt, wrap layers of duct tape on the wheel where the rubber band goes. This may require you to change the size of the rubber band belt so that it fits, as described earlier.
+	
+# 5.All information collected through all means are recent and will help us a lot in making our project
+
+
+
+
+
 
 
 
