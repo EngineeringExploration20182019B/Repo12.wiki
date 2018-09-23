@@ -258,6 +258,10 @@ So, we have found our design and will stick to it in order to complete our proje
 
 ![circuit diagram of conveyer belt](http://www.engineeringexpert.net/Engineering-Expert-Witness-Blog/http://www.engineeringexpert.net/web/Engineering-Expert-Witness-Blog/wp-content/uploads//2012/02/Relay14.jpg)[figure 6]
 
+![belt](https://www.labour.gov.on.ca/images/hs/cg_figure1.jpg) [figure 6.1]
+
+
+
  
 
 
