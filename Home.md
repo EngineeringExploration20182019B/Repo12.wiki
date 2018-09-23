@@ -260,6 +260,81 @@ So, we have found our design and will stick to it in order to complete our proje
 
 ![belt](https://www.labour.gov.on.ca/images/hs/cg_figure1.jpg) [figure 6.1]
 
+Conveyors are a basic element of many production systems, and needed a simple open source hardware design. Commercially available conveyors of similar size (with much higher quality engineering) seem to cost around $1000 onto which we need to add $200+ for a variable speed controller! It seemed possible to make a sufficiently good one for less than about 80$ and control it properly from a stepper motor.
+This is a small contribution toward a low-cost Open Conveyor. These tend to use rotisserie motors for continuous motion, whereas I needed the precise control of a stepper motor.
+# 7.Design of our conveyor belt after a lot of research.
+The strength, length and width of your conveyor needs to be determined. I cut the steel bar down to 180cm so it would fit on my desk, and chose a width of 40 cm with rollers every 15 cm which required 12 rollers. If it needs to be stronger you could triple the density of rollers
+## 7.1 Parts to be used for constructing (Internet)
+•	2 long pieces of steel bar or L-bar, preferably with 8 mm holes or slots. This should be wider than 30 mm - I used 38 mm L bar.
+•	Lengths of 25 mm outer diameter PVC tube often sold in 2 meter lengths with a tulip end.
+•	Roller skate bearings - cheap ones are fine
+•	8 mm nuts n bolts
+•	8 mm threaded rod. 1 m was enough for me.
+•	2 cable tighteners with 8 mm holes
+•	Some 'waxed' table cloth cut to size
+•	Some sandpaper or anti-slip sticky tape
+•	Some wide sticky tape or a needle and thread
+•	A 22 mm rubber bung with no hole, or a hole <8 mm
+•	Some plywood
+•	A stepper motor and suitable controller
+**PVC Tube**
+•	Cheap electrical tubing (IRL 25 mm) is used to make the rollers. Buy the cheapest quality with the 1.5 mm walls. Wise to take a bearing with you when buying this to make sure that it fits. It should push in with a gentle to medium push. You should not have to force.
+
+**Steel L-Bar**
+•	This is what is going to give most of the rigidity and allow you to attach it to a table or attach other tools to the conveyor. You need it to have a dimension that will allow a roller plus the belt to move freely. You'll also be attaching lots of 8 mm bolts, so it will help enormously if it has 8 mm slots in it.
+
+**Roller bearings**
+•	The classic 608 bearing has an outer diameter of 22 mm that corresponds with the inner diameter of the PVC tube. It also has an inner diameter of 8 mm which allows strong 8 mm bolts to be used. These can be picked up from sporty discount shops or eBay in packs of 8-10 for about 0.5 euros each.
+
+**22m Rubber Bung / washer**
+•	Somewhat rare but available in decent hardware shops, these allow you to grip to the inside of the plastic tube. They act as a coupler between a drive shaft and the tube. You probably can't find them with ~7 mm inner diameter, so you'll have to drill out the middle a little
+
+**Anti-slip sticky tape**
+•	This is an expensive luxury but works very well. It is like sandpaper on one side and very sticky on the other side. This is what grips the underneath of the table cloth. You may be able to just stick sandpaper onto one of your rollers, or use paint/varnish/glue and some sand.
+
+**'Waxed' Table cloth**
+•	These days they are made of a soft plastic coating with a fabric underside. They are generally sold in 1.5m widths which is far too large. The fabric side helps grip the grippe roller. The plastic top is flexible and relatively durable. This was the cheapest material I could find that had the right properties.
+
+**Stepper motor and controller**
+•	Typically, this might be a NEMA 17 motor + Arduino + Motor shield. I won't go into this side of things.
+The Upper values and data’s were obtained through   https://www.instructables.com/id/DIY-Conveyor-belt/ link for making the conveyer belt  
+## 7.2 Parts to be used for making conveyer belt(Example)
+             ###  7.2.1 servo motor- model futaba S3003 servo motor
+          This servo motor has a torque of 3.2Kg 
+          Features of Futaba S3003 servo motor are:
+•	Operating voltage                  : 4.8-6.0 
+•	Operating temperature          :20-60 Degree C
+•	Operating speed                    :0.23per sec for 4.8V motor and 0.19per sec for 6.0V motor
+•	Torque(4.8V)                       :44oz/in.(302kg.cm)
+•	Torque(6.0V)                       :56.8oz/in.(4.1kg.cm)
+•	Direction                              : counter clockwise / pulse travelling 1520-1900usec
+•	Current drain (4.8)               :7.2mA/die
+•	Current drain (6.0)               :8mA/die
+•	Bearing type                        : Plastic Bearing
+•	Gear Type                            : All Lyon Gears 
+•	Dimensions                         :(41*20*36mm)
+•	Weight                                 :37.2g
+
+A conveyor belt may be a size of 64*6cm and 61mm height and 25mm radius rotating wheel  
+
+# 8. The Cost Estimated (rough) for our project
+ A servo motor itself costs around 250-300Rs. As we are preparing a conveyor belt prototype    we need cardboard sheets ,2 motors, a conveyor belt, gears, wheels, some nuts bolts. totally this project may cost around 3500-4000Rs
+
+A large scale conveyor belt prototype costs around 11000-12000Rs but as we want to make prototype of small scale it may hardly costs 350-4000
+
+**Reference take by us are as follows: -**
+
+We have referred the information from the various websites
+Here are some of the YouTube links   
+•	https://www.youtube.com/watch?v=EOPCZhKGPLA&feature=youtu.be
+•	https://www.google.co.in/search?client=ucweb-b-bookmark&source=hp&ei=X8GFW6iuGdiH9QPawIioBQ&q=conveyor+belt+working+principle&oq=conveyer+belt+working+&gs_l=mobile-gws-wiz-hp.1.0.0i13j0i13i30l4.10526.18321..19931...3.0..1.1132.9477.2-10j13j0j1j1j1......0....1.......0..0j46j0i131j0i2i159j0i2i159i131j0i10j0i2i159i13j0i2i159i10j0i22i10i30j0i22i30.d7OB497rywU
+•	https://youtu.be/vzNTRD3nu3M
+•	https://youtu.be/bqR_8BXitFQ
+•	https://youtu.be/6VqS8c_eC0U
+•	https://youtu.be/O7-fqALo8nI
+Here are some of the images of the Cargo Robo 
+
+
 
 
  
