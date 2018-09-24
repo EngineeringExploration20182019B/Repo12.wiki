@@ -412,6 +412,17 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 ![jcjdj](https://user-images.githubusercontent.com/42490285/45959103-f8501980-bfcd-11e8-8b1f-3cec27dbf440.jpg)
 
+|Objectives| Weightage|
+|--------|--------|
+|Safety| 5|
+|Ease of use| 3|
+|Portability|2|
+|Use of standard parts|6|
+|Cost|4|
+
+
+
+
 
 
 
