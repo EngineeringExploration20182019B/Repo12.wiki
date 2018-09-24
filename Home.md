@@ -21,8 +21,8 @@
 | 3 |  How friendly can be the machine |  |
 | 4 |  What is maintenance of the machine | | 
 
-Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statements.
-       Following was the information obtained through basic research and customer interaction
+ Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statements.
+      Following was the information obtained through basic research and customer interaction
 
 |Observation and from  Lit. Survey | **Requirement** |
 |----------------|--------------------|
