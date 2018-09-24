@@ -394,6 +394,9 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 ### GLASS BOX REPRESENTATION OF THE ABOVE SYSTEM
 
+![BBB](https://user-images.githubusercontent.com/42490285/45939568-58bc6800-bf88-11e8-9373-f7f451199580.PNG)
+
+
 
 
 
