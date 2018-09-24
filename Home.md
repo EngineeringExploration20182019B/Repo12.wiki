@@ -369,19 +369,19 @@ Here are some of the images of the Cargo Robo
 
 ![picture](https://www.researchgate.net/profile/Diego_Perez_Losada/publication/257815192/figure/fig1/AS:297470132277261@1447933814719/Pick-up-cell-An-industrial-arm-gets-boxes-from-a-conveyor-belt-and-drops-it-on-top-of-a.png)
 
-# CONCEPTUAL DESIGN
+# 9. CONCEPTUAL DESIGN
 
-## NEED STATEMENT
+## 9.1  NEED STATEMENT
 
 Design a CARGO ROBO for the clients which can carry the goods for the distance of 40cm horizontally and can be flexed too for the vertical direction and cover it's distance for the time within 6 second and can carry the maximum weight of 1Kg and the cost of Rs 8000 . The breadth of ROBO is 7 cm and length of 50cm.
 
 ![chill](https://user-images.githubusercontent.com/42490285/45930583-dd6e9e00-bf16-11e8-812f-e2c4bc8977e9.PNG)
 
-## FUNCTIONAL STRUCTURE
+## 9.2 FUNCTIONAL STRUCTURE
 
 ![BHJJVJHV](https://user-images.githubusercontent.com/42490285/45931267-8ec60180-bf20-11e8-8a94-8f026324175c.PNG)
 
-### The INPUT and OUTPUT of the system and represent black box model
+### 9.3 The INPUT and OUTPUT of the system and represent black box model
 
 |**INPUTS**| **OUTPUTS**|
 |-------|------|
@@ -392,9 +392,18 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 ![ghj](https://user-images.githubusercontent.com/42490285/45931615-44934f00-bf25-11e8-918c-406dd046288d.PNG)
 
-### GLASS BOX REPRESENTATION OF THE ABOVE SYSTEM
+### 9.4 GLASS BOX REPRESENTATION OF THE ABOVE SYSTEM
 
 ![BBB](https://user-images.githubusercontent.com/42490285/45939568-58bc6800-bf88-11e8-9373-f7f451199580.PNG)
+
+9.5 MORPHOLOGICAL CHART
+
+|FUNCTIONS|MEAN 1| MEAN 2| MEAN 3 | MEAN 4|
+|---------|------|--------|------|---------|
+|1. Authenticating the user|By the use of card scanner|By verifying the individual code|By the mean of scanning QR code of user| By the mean of face recognizer also|
+|2. Detecting the presence of goods| Can be sensed by sensor| Can be weighed by weighing machine|flintee weight sensor to detect the weight | Presence of good can be sensed by IR sensor|
+|3.Pulling up of the system or down to|By the help  of pulley|By the mean of roped & pulley| By the mean of hydaulic telescope|  |
+|4. Stopping of the system after withdrawal| By sensing the absence of good(IR Sensor)|By the mean of L.B. sensor|Ultrasonic sensor is used to detect distance| Accelerometer to know RPM of machine|
 
 
 
