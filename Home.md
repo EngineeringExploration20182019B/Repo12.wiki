@@ -410,6 +410,8 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 ![hdhs](https://user-images.githubusercontent.com/42490285/45958142-8080ef80-bfcb-11e8-90d4-a2b660b4def6.jpg)
 
+![jcjdj](https://user-images.githubusercontent.com/42490285/45959103-f8501980-bfcd-11e8-8b1f-3cec27dbf440.jpg)
+
 
 
 
