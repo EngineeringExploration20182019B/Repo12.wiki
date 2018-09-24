@@ -406,6 +406,12 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 |3.Pulling up of the system or down to|By the help  of pulley|By the mean of roped & pulley| By the mean of hydaulic telescope|  |
 |4. Stopping of the system after withdrawal| By sensing the absence of good(IR Sensor)|By the mean of L.B. sensor|Ultrasonic sensor is used to detect distance| Accelerometer to know RPM of machine|
 
+# Conceptual Design
+
+![hdhs](https://user-images.githubusercontent.com/42490285/45958142-8080ef80-bfcb-11e8-90d4-a2b660b4def6.jpg)
+
+
+
 
 
 
