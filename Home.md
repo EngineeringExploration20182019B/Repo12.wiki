@@ -420,16 +420,20 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 |Use of standard parts|6|
 |Cost|4|
 
-PUGH Chart
+## PUGH Chart
 
-|Objectives|Design Idea 1| Design Idea 2| Design Idea 3| Design Idea 4|
+|**Objectives**|**Design Idea 1**|** Design Idea 2**| **Design Idea 3**| **Design Idea 4**|
 |--------|------------|---------|--------|-------|
-| Safety| + | - | Datum | +|
-|Ease of Use|++|0|Datum|-|
-|Portability|+|-|Datum|0|
-|Use of standard parts|++|0|Datum|+|
-|Cost|0|-|Datum|+|
-|+ SCORE|
+| **Safety**| + | 0 | Datum | +|
+|**Ease of Use**|++|+|Datum|-|
+|**Portability**|+|-|Datum|0|
+|**Use of standard parts**|++|0|Datum|+|
+|**Cost**|0|+|Datum|+|
+|**+ SCORE**|24|8|0|14|
+|**-SCORE** |0|2|0|3|
+|**TOTAL**|24|6|0|11|
+
+The Best Concept selected is **Design Idea 1**
 
 
 
