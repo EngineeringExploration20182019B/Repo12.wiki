@@ -439,6 +439,8 @@ The Best Concept selected is **Design Idea 1**
 
 ![zczcz](https://user-images.githubusercontent.com/42490285/46021560-d28e4780-c095-11e8-8eca-9b1224b3d5e8.PNG)
 
+![jdjd](https://user-images.githubusercontent.com/42490285/46023192-fbfca280-c098-11e8-8b2b-1de4b139bbbc.PNG)
+
 ## COMPONENT HIERARCHY
 
 ![vvv](https://user-images.githubusercontent.com/42490285/46022059-bdfe7f00-c096-11e8-883c-61d544807ea8.PNG)
