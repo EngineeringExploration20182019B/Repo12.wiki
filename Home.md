@@ -435,6 +435,8 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 The Best Concept selected is **Design Idea 1**
 
+![zczcz](https://user-images.githubusercontent.com/42490285/46021560-d28e4780-c095-11e8-8eca-9b1224b3d5e8.PNG)
+
 
 
 
