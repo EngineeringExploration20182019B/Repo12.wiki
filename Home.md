@@ -397,7 +397,7 @@ Design a CARGO ROBO for the clients which can carry the goods for the distance o
 
 ![BBB](https://user-images.githubusercontent.com/42490285/45939568-58bc6800-bf88-11e8-9373-f7f451199580.PNG)
 
-9.5 MORPHOLOGICAL CHART
+## 9.5 MORPHOLOGICAL CHART
 
 |FUNCTIONS|MEAN 1| MEAN 2| MEAN 3 | MEAN 4|
 |---------|------|--------|------|---------|
