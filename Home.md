@@ -445,6 +445,8 @@ The Best Concept selected is **Design Idea 1**
 
 ![vvv](https://user-images.githubusercontent.com/42490285/46022059-bdfe7f00-c096-11e8-883c-61d544807ea8.PNG)
 
+# GEOMETRIC LAYOUT
+
 
 
 
