@@ -1,0 +1,3 @@
+# CARGO ROBO 
+
+Cargo from one multi-storied building is to be transferred to another. Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design z solution to transfer the cargo to other building directly
